@@ -1,0 +1,223 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/steph4n-gh/hackrf-edge/raw/main/schemas/qualification-summary-v1.schema.json",
+  "title": "HackRF Edge qualification summary",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "candidate",
+    "status",
+    "publication",
+    "hardware_boundary",
+    "results",
+    "errata",
+    "claims",
+    "evidence"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "schema_version": {
+      "const": 1
+    },
+    "candidate": {
+      "type": "string",
+      "pattern": "^[a-z0-9._-]+$"
+    },
+    "status": {
+      "type": "string",
+      "minLength": 1
+    },
+    "publication": {
+      "enum": [
+        "metadata-only",
+        "public"
+      ]
+    },
+    "hardware_boundary": {
+      "type": "object",
+      "required": [
+        "hackrf_one",
+        "portapack",
+        "media_tested"
+      ],
+      "properties": {
+        "hackrf_one": {
+          "type": "object",
+          "required": [
+            "board_family",
+            "rf_transceiver",
+            "devices_tested"
+          ],
+          "properties": {
+            "board_family": {
+              "type": "string",
+              "minLength": 1
+            },
+            "rf_transceiver": {
+              "type": "string",
+              "minLength": 1
+            },
+            "devices_tested": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "additionalProperties": false
+        },
+        "portapack": {
+          "type": "object",
+          "required": [
+            "model",
+            "devices_tested"
+          ],
+          "properties": {
+            "model": {
+              "type": "string",
+              "minLength": 1
+            },
+            "devices_tested": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "additionalProperties": false
+        },
+        "media_tested": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "results": {
+      "type": "object",
+      "required": [
+        "state_transitions",
+        "mode_round_trips",
+        "soak_sample_rate_sps",
+        "soak_duration_seconds",
+        "soak_loss_counters",
+        "readback_bytes",
+        "readback_exact_match",
+        "antenna_bias_word",
+        "card_slow_clean_prefix_samples"
+      ],
+      "properties": {
+        "state_transitions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "mode_round_trips": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "soak_sample_rate_sps": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "soak_duration_seconds": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "soak_loss_counters": {
+          "type": "object",
+          "required": [
+            "stream",
+            "queue",
+            "storage"
+          ],
+          "properties": {
+            "stream": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "queue": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "storage": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "additionalProperties": false
+        },
+        "readback_bytes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "readback_exact_match": {
+          "type": "boolean"
+        },
+        "antenna_bias_word": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "card_slow_clean_prefix_samples": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "errata": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "claims": {
+      "type": "object",
+      "required": [
+        "general_purpose_usb_recorder_published",
+        "broad_hardware_support",
+        "broad_media_support",
+        "calibrated_rf_performance",
+        "second_receiver_validation",
+        "standalone_full_card_slow_success"
+      ],
+      "properties": {
+        "general_purpose_usb_recorder_published": {
+          "type": "boolean"
+        },
+        "broad_hardware_support": {
+          "type": "boolean"
+        },
+        "broad_media_support": {
+          "type": "boolean"
+        },
+        "calibrated_rf_performance": {
+          "type": "boolean"
+        },
+        "second_receiver_validation": {
+          "type": "boolean"
+        },
+        "standalone_full_card_slow_success": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "evidence": {
+      "type": "object",
+      "required": [
+        "private_evidence_retained",
+        "independently_public_verifiable"
+      ],
+      "properties": {
+        "private_evidence_retained": {
+          "type": "boolean"
+        },
+        "independently_public_verifiable": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

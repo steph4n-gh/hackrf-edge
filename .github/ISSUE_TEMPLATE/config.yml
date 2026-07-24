@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security report
+    url: https://github.com/steph4n-gh/hackrf-edge/security/advisories/new
+    about: Privately report a suspected vulnerability.
+  - name: Usage and support
+    url: https://github.com/steph4n-gh/hackrf-edge/discussions
+    about: Ask questions without opening a defect.

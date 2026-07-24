@@ -1,0 +1,49 @@
+{
+  "$schema": "../../schemas/qualification-summary-v1.schema.json",
+  "schema_version": 1,
+  "candidate": "prxq0016",
+  "status": "PASS_WITH_PROCEDURAL_ERRATUM",
+  "publication": "metadata-only",
+  "hardware_boundary": {
+    "hackrf_one": {
+      "board_family": "pre-r6",
+      "rf_transceiver": "MAX2837",
+      "devices_tested": 1
+    },
+    "portapack": {
+      "model": "H2+",
+      "devices_tested": 1
+    },
+    "media_tested": 1
+  },
+  "results": {
+    "state_transitions": 246,
+    "mode_round_trips": 20,
+    "soak_sample_rate_sps": 20000000,
+    "soak_duration_seconds": 600.861338,
+    "soak_loss_counters": {
+      "stream": 0,
+      "queue": 0,
+      "storage": 0
+    },
+    "readback_bytes": 1048576,
+    "readback_exact_match": true,
+    "antenna_bias_word": 0,
+    "card_slow_clean_prefix_samples": 9187328
+  },
+  "errata": [
+    "E2"
+  ],
+  "claims": {
+    "general_purpose_usb_recorder_published": false,
+    "broad_hardware_support": false,
+    "broad_media_support": false,
+    "calibrated_rf_performance": false,
+    "second_receiver_validation": false,
+    "standalone_full_card_slow_success": false
+  },
+  "evidence": {
+    "private_evidence_retained": true,
+    "independently_public_verifiable": false
+  }
+}

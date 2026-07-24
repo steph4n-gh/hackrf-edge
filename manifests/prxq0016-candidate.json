@@ -1,0 +1,46 @@
+{
+  "$schema": "../schemas/component-manifest-v1.schema.json",
+  "schema_version": 1,
+  "candidate": "prxq0016",
+  "state": "qualification-metadata-only",
+  "release_authority": false,
+  "public_release": null,
+  "distribution": {
+    "authorized": false,
+    "artifacts": []
+  },
+  "components": [
+    {
+      "id": "hackrf-firmware",
+      "release_requirement": "required",
+      "upstream": "https://github.com/greatscottgadgets/hackrf",
+      "edge_repository": null,
+      "edge_commit": null,
+      "publication_status": "pending"
+    },
+    {
+      "id": "mayhem-firmware",
+      "release_requirement": "required",
+      "upstream": "https://github.com/portapack-mayhem/mayhem-firmware",
+      "edge_repository": null,
+      "edge_commit": null,
+      "publication_status": "pending"
+    },
+    {
+      "id": "soapyhackrf",
+      "release_requirement": "optional",
+      "upstream": "https://github.com/pothosware/SoapyHackRF",
+      "edge_repository": null,
+      "edge_commit": null,
+      "publication_status": "pending"
+    },
+    {
+      "id": "sattime",
+      "release_requirement": "optional",
+      "upstream": null,
+      "edge_repository": null,
+      "edge_commit": null,
+      "publication_status": "pending"
+    }
+  ]
+}

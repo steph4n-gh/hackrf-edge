@@ -1,0 +1,57 @@
+name: Hardware compatibility report
+description: Submit an anonymized community compatibility observation.
+title: "[Hardware]: "
+labels:
+  - hardware
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Never submit a device serial or RF capture. Report only the minimum
+        hardware characteristics needed to reproduce the result.
+  - type: input
+    id: candidate
+    attributes:
+      label: Candidate or commit
+    validations:
+      required: true
+  - type: input
+    id: hackrf
+    attributes:
+      label: HackRF board revision and RF chip
+      placeholder: pre-r6, MAX2837
+    validations:
+      required: true
+  - type: input
+    id: portapack
+    attributes:
+      label: PortaPack model
+      placeholder: H2+
+    validations:
+      required: true
+  - type: input
+    id: media
+    attributes:
+      label: SD model, capacity, and filesystem
+      description: Do not include a card serial or volume UUID.
+  - type: textarea
+    id: result
+    attributes:
+      label: Exact test result
+      description: Include rates, duration, counters, and recovery outcome.
+    validations:
+      required: true
+  - type: input
+    id: digest
+    attributes:
+      label: Public artifact SHA-256
+      description: Leave blank when no publicly distributed artifact exists.
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Aggregation consent
+      options:
+        - label: I consent to anonymized aggregation of this result.
+          required: true
+        - label: I removed identifiers, captures, paths, and secrets.
+          required: true

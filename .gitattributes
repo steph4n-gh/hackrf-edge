@@ -1,0 +1,15 @@
+* text=auto eol=lf
+*.md text diff=markdown
+*.json text
+*.yml text
+*.yaml text
+*.py text
+*.h text
+*.c text
+*.bin binary
+*.dfu binary
+*.img binary
+*.ppfw binary
+*.ppma binary
+*.c8 binary
+*.prx binary

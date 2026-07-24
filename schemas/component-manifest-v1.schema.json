@@ -1,0 +1,140 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/steph4n-gh/hackrf-edge/raw/main/schemas/component-manifest-v1.schema.json",
+  "title": "HackRF Edge component manifest",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "candidate",
+    "state",
+    "release_authority",
+    "distribution",
+    "components"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "candidate": {
+      "type": "string",
+      "pattern": "^[a-z0-9._-]+$"
+    },
+    "state": {
+      "enum": [
+        "qualification-metadata-only",
+        "release"
+      ]
+    },
+    "release_authority": {
+      "type": "boolean"
+    },
+    "public_release": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "distribution": {
+      "type": "object",
+      "required": [
+        "authorized",
+        "artifacts"
+      ],
+      "properties": {
+        "authorized": {
+          "type": "boolean"
+        },
+        "artifacts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "role",
+              "bytes",
+              "sha256",
+              "download_url"
+            ],
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "role": {
+                "type": "string",
+                "minLength": 1
+              },
+              "bytes": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "download_url": {
+                "type": "string",
+                "pattern": "^https://"
+              }
+            },
+            "additionalProperties": true
+          }
+        }
+      },
+      "additionalProperties": true
+    },
+    "components": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "release_requirement",
+          "upstream",
+          "edge_repository",
+          "edge_commit",
+          "publication_status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "release_requirement": {
+            "enum": [
+              "required",
+              "optional"
+            ]
+          },
+          "upstream": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "edge_repository": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "edge_commit": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "publication_status": {
+            "enum": [
+              "pending",
+              "published"
+            ]
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}

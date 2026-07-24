@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: >-
+  If you use HackRF Edge protocols, reference implementations, or published
+  qualification results, please cite this repository and the exact commit.
+title: HackRF Edge
+type: software
+authors:
+  - name: HackRF Edge contributors
+repository-code: https://github.com/steph4n-gh/hackrf-edge
+url: https://github.com/steph4n-gh/hackrf-edge
+license:
+  - MIT
+  - Apache-2.0
+abstract: >-
+  An experimental evidence-bearing precision-receive stack for HackRF One
+  and PortaPack, with explicit continuity, receiver-state, and loss metadata.
+keywords:
+  - software-defined radio
+  - HackRF
+  - PortaPack
+  - RF acquisition
+  - capture integrity
