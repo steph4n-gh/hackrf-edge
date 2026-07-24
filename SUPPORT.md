@@ -12,11 +12,11 @@ offering.
 - Use **GitHub private vulnerability reporting** for security-sensitive
   material.
 
-Before reporting a problem, read:
+Before installing or reporting a problem, read:
 
 - [hardware support](docs/hardware-support.md);
-- [installation boundary](docs/installation.md);
-- [recovery boundary](docs/recovery.md); and
+- [installation procedure](docs/installation.md);
+- [recovery procedure](docs/recovery.md); and
 - [safety guidance](docs/safety.md).
 
 ## What to include
@@ -32,10 +32,10 @@ The P16 evidence covers one pre-r6/MAX2837 HackRF One with PortaPack H2+ and
 one SD card. Maintainers may help interpret community results from other
 hardware, but that does not make those configurations supported.
 
-No public P16 installer or firmware release currently exists. The project
-cannot safely support binaries obtained from an unofficial mirror or a
-package whose checksum and corresponding source are not in an authorized
-release manifest.
+The project supports only the documented `v0.1.0-alpha.1` evaluation
+boundary. It cannot safely support binaries obtained from an unofficial
+mirror or a package whose checksum and corresponding source are not in an
+authorized release manifest.
 
 There is no warranty of loss-free capture, RF accuracy, fitness for a
 particular purpose, or recovery from an interrupted firmware write.

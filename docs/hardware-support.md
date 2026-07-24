@@ -1,4 +1,4 @@
-# Hardware support
+# Hardware support for v0.1.0-alpha.1
 
 HackRF Edge currently has a qualification result for one hardware
 configuration, not a broad support matrix.
@@ -31,7 +31,7 @@ mean every unit of the same model will behave identically.
 
 | Configuration | Status |
 | --- | --- |
-| Regular pre-r6/MAX2837 HackRF One + PortaPack H2+ matching the P16 scope | Qualified on one unit; experimental |
+| Regular pre-r6/MAX2837 HackRF One + PortaPack H2+ matching the P16 scope | Qualified on one unit; `v0.1.0-alpha.1` experimental release |
 | Additional pre-r6 HackRF One or H2+ units | Unsupported until independently tested |
 | HackRF One r6 or another RF front end | Unsupported |
 | HackRF Pro | Unsupported |

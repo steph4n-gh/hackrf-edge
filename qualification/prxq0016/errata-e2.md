@@ -43,5 +43,6 @@ firmware, or create a broad media-support claim.
 
 This is a sanitized public explanation of the procedural correction. Private
 evidence and device-specific qualification material remain outside this
-repository. Distribution of the qualified private P16 package is not
-authorized.
+repository. The qualified private package remains non-distributable; the
+separately reviewed `v0.1.0-alpha.1` package is authorized by its own release
+manifest.

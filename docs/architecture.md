@@ -92,9 +92,10 @@ Host software has three responsibilities:
 2. preserve continuity and receiver-state boundaries; and
 3. fail closed when identity, format, accounting, or integrity is unknown.
 
-Future public component repositories will be linked and pinned in a release
-manifest. Until then, a design description is not an installable host
-distribution.
+Public component repositories are linked and pinned by each release manifest.
+The first published cohort is recorded in
+[`v0.1.0-alpha.1.json`](../manifests/v0.1.0-alpha.1.json). A design
+description or moving branch is not an installable distribution.
 
 ## Trust boundary
 

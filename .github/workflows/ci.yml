@@ -20,9 +20,10 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
       - name: Validate public tree
         run: python3 scripts/check_public_tree.py
-      - name: Validate candidate manifest
+      - name: Validate manifests and qualification
         run: |
           python3 scripts/verify_manifest.py manifests/prxq0016-candidate.json
+          python3 scripts/verify_manifest.py manifests/v0.1.0-alpha.1.json
           python3 scripts/verify_qualification.py qualification/prxq0016/summary.json
       - name: Run policy unit tests
         run: python3 -m unittest discover -s scripts -p "test_*.py"

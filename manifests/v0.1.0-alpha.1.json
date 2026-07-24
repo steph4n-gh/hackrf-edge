@@ -1,0 +1,84 @@
+{
+  "$schema": "../schemas/component-manifest-v1.schema.json",
+  "schema_version": 1,
+  "candidate": "prxq0016",
+  "state": "release",
+  "release_authority": true,
+  "public_release": "v0.1.0-alpha.1",
+  "distribution": {
+    "authorized": true,
+    "artifacts": [
+      {
+        "name": "hackrf-edge-v0.1.0-alpha.1.ppfw.tar",
+        "role": "preferred matching Mayhem aggregate and removable-application cohort",
+        "bytes": 2826240,
+        "sha256": "45b378d0b4cd9176b37bd96533f4a97896f88d64a317842b96952bdea0c0feae",
+        "download_url": "https://github.com/steph4n-gh/hackrf-edge/releases/download/v0.1.0-alpha.1/hackrf-edge-v0.1.0-alpha.1.ppfw.tar"
+      },
+      {
+        "name": "hackrf-edge-v0.1.0-alpha.1.bin",
+        "role": "persistent 1 MiB HackRF and Mayhem aggregate for the qualified flash geometry",
+        "bytes": 1048576,
+        "sha256": "e45295c31dcc08b5008b3abc92d3ce2da2254883b14292341f57da56a654884d",
+        "download_url": "https://github.com/steph4n-gh/hackrf-edge/releases/download/v0.1.0-alpha.1/hackrf-edge-v0.1.0-alpha.1.bin"
+      },
+      {
+        "name": "hackrf-edge-v0.1.0-alpha.1-source.tar.gz",
+        "role": "corresponding source for the released firmware artifacts",
+        "bytes": 283161380,
+        "sha256": "3d8ffc252b2bd93a1caf1490752df25859a3d6f73b6843ed43a0a10489d13067",
+        "download_url": "https://github.com/steph4n-gh/hackrf-edge/releases/download/v0.1.0-alpha.1/hackrf-edge-v0.1.0-alpha.1-source.tar.gz"
+      },
+      {
+        "name": "SHA256SUMS",
+        "role": "SHA-256 inventory for all other release assets",
+        "bytes": 306,
+        "sha256": "b95e3ee829a355e11d3bc85f6149f0db1fbbd70f78d3c1e1e4a1c43112c103dc",
+        "download_url": "https://github.com/steph4n-gh/hackrf-edge/releases/download/v0.1.0-alpha.1/SHA256SUMS"
+      }
+    ]
+  },
+  "build": {
+    "container": "ghcr.io/steph4n-gh/hackrf-edge-build@sha256:aa3842b2adc497c4f5d15b9e1a26621e8813590d5f435c543718ddc47d335112",
+    "script": "scripts/build_v0.1.0-alpha.1.sh",
+    "script_bytes": 2975,
+    "script_sha256": "7386b683f9c916eec37e2a2b609aa035959d69882dbe11c6a8901aa1dc1a98e8",
+    "version_string": "prxq0016",
+    "source_date_epoch": 0,
+    "network": "disabled"
+  },
+  "components": [
+    {
+      "id": "hackrf-firmware",
+      "release_requirement": "required",
+      "upstream": "https://github.com/portapack-mayhem/hackrf",
+      "edge_repository": "https://github.com/steph4n-gh/hackrf-edge-firmware",
+      "edge_commit": "13ea6518c6d3348c682b11ffcd0abe3482abf855",
+      "publication_status": "published"
+    },
+    {
+      "id": "mayhem-firmware",
+      "release_requirement": "required",
+      "upstream": "https://github.com/portapack-mayhem/mayhem-firmware",
+      "edge_repository": "https://github.com/steph4n-gh/mayhem-edge-firmware",
+      "edge_commit": "ef349833d3bb496477809478fa218ed4697e809e",
+      "publication_status": "published"
+    },
+    {
+      "id": "soapyhackrf",
+      "release_requirement": "optional",
+      "upstream": "https://github.com/pothosware/SoapyHackRF",
+      "edge_repository": null,
+      "edge_commit": null,
+      "publication_status": "pending"
+    },
+    {
+      "id": "sattime",
+      "release_requirement": "optional",
+      "upstream": null,
+      "edge_repository": null,
+      "edge_commit": null,
+      "publication_status": "pending"
+    }
+  ]
+}

@@ -6,9 +6,10 @@ recovery, and narrowly stated hardware claims.
 
 ## Current public scope
 
-This repository is presently a metadata, protocol, reference, and
-qualification hub. A pull request must not introduce firmware binaries,
-device-specific evidence, or an unpinned dependency on a private repository.
+This repository is a release-authority, protocol, reference, and
+qualification hub. Firmware assets belong in an authorized GitHub Release,
+not in the Git tree. A pull request must not introduce device-specific
+evidence or an unpinned dependency on a private repository.
 
 Good first contributions include:
 
