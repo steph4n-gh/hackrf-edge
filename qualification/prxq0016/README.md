@@ -6,18 +6,16 @@
 | --- | --- |
 | Qualification result | `PASS_WITH_PROCEDURAL_ERRATUM` |
 | Qualified-package status | Retained private evidence; distribution not authorized |
-| Public distribution | Metadata only; no firmware assets |
+| Public distribution | `v0.1.0-alpha.1` separately reviewed and authorized |
 | Qualification mode | Receive-only |
 | Hardware scope | One regular pre-r6/MAX2837 HackRF One with PortaPack H2+ |
 
-P16 is a technically meaningful experimental candidate. Its result supports
-continued development and community evaluation planning, but the qualified
-private package does not authorize public redistribution.
-
-A future public alpha may package the qualified candidate only after a new
-distribution review establishes public source pins, artifact checksums,
-corresponding-source compliance, portable installation and recovery
-instructions, and explicit release authority.
+P16 is a technically meaningful experimental candidate. The qualified
+private package remains evidence and does not itself authorize
+redistribution. A separate distribution review established public source
+pins, artifact checksums, corresponding source, installation and recovery
+instructions, and explicit authority for
+[`v0.1.0-alpha.1`](../../docs/releases/v0.1.0-alpha.1.md).
 
 ## Public result
 
@@ -87,3 +85,5 @@ The same public result is available as
 [machine-readable JSON](summary.json); its component publication boundary is
 recorded in the
 [`prxq0016` candidate manifest](../../manifests/prxq0016-candidate.json).
+The separate public distribution is authorized by the
+[`v0.1.0-alpha.1` release manifest](../../manifests/v0.1.0-alpha.1.json).

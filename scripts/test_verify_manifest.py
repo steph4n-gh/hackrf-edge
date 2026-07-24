@@ -52,12 +52,22 @@ class ManifestPolicyTests(unittest.TestCase):
             component["publication_status"] = "published"
         return data
 
+    def checked_in_release(self) -> dict:
+        return json.loads(
+            (ROOT / "manifests/v0.1.0-alpha.1.json").read_text(
+                encoding="utf-8"
+            )
+        )
+
     def assert_rejected(self, data: dict, contains: str) -> None:
         with self.assertRaisesRegex(SystemExit, contains):
             validate_candidate(data)
 
     def test_checked_in_candidate_is_valid_metadata_only(self) -> None:
         validate_candidate(self.candidate())
+
+    def test_checked_in_release_is_valid(self) -> None:
+        validate_candidate(self.checked_in_release())
 
     def test_complete_release_shape_is_accepted(self) -> None:
         validate_candidate(self.release())

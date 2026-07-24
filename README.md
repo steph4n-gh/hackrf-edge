@@ -16,13 +16,11 @@ quarantine compromised acquisition data.
 
 > **Current publication status**
 >
-> This repository currently publishes protocols, documentation, reference
-> layouts, and a sanitized qualification record. It does not yet publish a
-> firmware installer or authorized binary release. The qualified private
-> `prxq0016` (P16) package is retained as evidence; distribution is not
-> authorized. A future experimental alpha requires a new public package, exact
-> public source pins, checksums, licensing review, and explicit release
-> authority.
+> [`v0.1.0-alpha.1`](docs/releases/v0.1.0-alpha.1.md) is the first authorized
+> experimental release. It publishes the exact P16 firmware bytes as a
+> separately reviewed package with public source pins, corresponding source,
+> checksums, and a narrow installation boundary. The original qualified seal
+> remains private and non-distributable.
 
 ## What Edge adds
 
@@ -48,7 +46,7 @@ The private P16 candidate completed a narrow, single-device qualification:
 | Area | Result |
 | --- | --- |
 | Overall result | `PASS_WITH_PROCEDURAL_ERRATUM` |
-| Distribution status | Metadata only; distribution not authorized |
+| Distribution status | `v0.1.0-alpha.1` authorized as a separate public package |
 | Hardware scope | One regular pre-r6/MAX2837 HackRF One with PortaPack H2+ |
 | Rate transitions | 246/246 |
 | Round trips | 20/20 |
@@ -71,7 +69,8 @@ This is the public project hub. It is intended to contain:
 
 - normative Edge and PRX wire specifications;
 - portable reference layouts and tests;
-- public architecture, safety, installation, and recovery documentation;
+- public architecture, safety, installation, recovery, and release
+  documentation;
 - sanitized qualification summaries; and
 - exact links and commit pins for public component repositories.
 
@@ -88,11 +87,12 @@ public repository and exact commit.
 
 - [Architecture](docs/architecture.md)
 - [Hardware scope](docs/hardware-support.md)
-- [Installation boundary](docs/installation.md)
-- [Recovery boundary](docs/recovery.md)
+- [Install v0.1.0-alpha.1](docs/installation.md)
+- [Recovery](docs/recovery.md)
 - [RF and hardware safety](docs/safety.md)
 - [Qualification method](docs/qualification-method.md)
 - [P16 qualification record](qualification/prxq0016/README.md)
+- [v0.1.0-alpha.1 release record](docs/releases/v0.1.0-alpha.1.md)
 - [Contributing](CONTRIBUTING.md)
 - [Security policy](SECURITY.md)
 
@@ -126,9 +126,9 @@ repository is available under either the MIT License or Apache License 2.0,
 at your option (`MIT OR Apache-2.0`).
 
 HackRF, Mayhem, libhackrf, SoapyHackRF, and other components retain their own
-upstream licenses and notices. A future firmware binary release must provide
-the corresponding source and notices required by every shipped component.
-See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+upstream licenses and notices. Every firmware binary release must provide the
+corresponding source and notices required by each shipped component. See
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 [HackRF and HackRF One are trademarks of Great Scott Gadgets](https://github.com/greatscottgadgets/hackrf/blob/main/TRADEMARK).
 HackRF Edge is an independent project and is not affiliated with, endorsed

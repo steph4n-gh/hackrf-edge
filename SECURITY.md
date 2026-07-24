@@ -5,12 +5,13 @@
 | Material | Security status |
 | --- | --- |
 | Public documentation, specifications, reference layouts, and validation tools on `main` | Reviewed and maintained |
+| `v0.1.0-alpha.1` release assets and exact source pins | Public experimental prerelease; narrow hardware scope |
 | `prxq0016` qualified firmware seal | Private, experimental, and not publicly supported or distributed |
 | Historical engineering candidates | Unsupported |
 
-There is currently no public HackRF Edge firmware release. A GitHub tag,
-qualification record, checksum, or protocol document is not by itself an
-authorization to install firmware.
+Only assets named by an authorized release manifest are public HackRF Edge
+firmware. A GitHub tag, qualification record, checksum, or protocol document
+is not by itself an authorization to install another image.
 
 ## Report a vulnerability privately
 

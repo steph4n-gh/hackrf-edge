@@ -8,16 +8,17 @@ licenses.
 
 | Component | Release role | Upstream | Current Edge publication status |
 | --- | --- | --- | --- |
-| Public umbrella | Required | [steph4n-gh/hackrf-edge](https://github.com/steph4n-gh/hackrf-edge) | Published metadata and documentation |
-| HackRF firmware and `libhackrf` | Required | [greatscottgadgets/hackrf](https://github.com/greatscottgadgets/hackrf) | Edge fork/commit publication pending |
-| PortaPack Mayhem | Required | [portapack-mayhem/mayhem-firmware](https://github.com/portapack-mayhem/mayhem-firmware) | Edge fork/commit publication pending |
+| Public umbrella | Required | [steph4n-gh/hackrf-edge](https://github.com/steph4n-gh/hackrf-edge) | Published release authority and documentation |
+| HackRF firmware and `libhackrf` | Required | [portapack-mayhem/hackrf](https://github.com/portapack-mayhem/hackrf) | [Edge fork](https://github.com/steph4n-gh/hackrf-edge-firmware) at `13ea6518c6d3348c682b11ffcd0abe3482abf855` |
+| PortaPack Mayhem | Required | [portapack-mayhem/mayhem-firmware](https://github.com/portapack-mayhem/mayhem-firmware) | [Edge fork](https://github.com/steph4n-gh/mayhem-edge-firmware) at `ef349833d3bb496477809478fa218ed4697e809e` |
 | SoapyHackRF | Optional | [pothosware/SoapyHackRF](https://github.com/pothosware/SoapyHackRF) | Edge integration publication pending |
 | SatTime | Optional | Project-specific source | Public repository and exact integration pin pending |
 
-The absence of an Edge repository link is intentional. The project will not
-publish a guessed URL or describe a private commit as publicly reproducible.
-The current machine-readable map is the
-[`prxq0016` metadata-only candidate manifest](../manifests/prxq0016-candidate.json).
+The release map is
+[`v0.1.0-alpha.1.json`](../manifests/v0.1.0-alpha.1.json). The earlier
+[`prxq0016` candidate manifest](../manifests/prxq0016-candidate.json) remains
+an immutable metadata-only qualification boundary; it does not itself
+authorize distribution.
 
 ## When a component becomes public-release material
 
